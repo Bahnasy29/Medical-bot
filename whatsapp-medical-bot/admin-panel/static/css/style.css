@@ -1,0 +1,127 @@
+/* تنسيق عام للصفحة */
+body {
+    background-color: #f8f9fa;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* تنسيق العناوين */
+h1, h2, h3, h4, h5, h6 {
+    color: #0d6efd;
+}
+
+/* تنسيق البطاقات */
+.card {
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    border: none;
+}
+
+.card-header {
+    border-radius: 10px 10px 0 0 !important;
+}
+
+/* ألوان الطبي */
+.bg-primary {
+    background-color: #0d6efd !important;
+}
+
+.bg-info {
+    background-color: #0dcaf0 !important;
+}
+
+/* تنسيق الجداول */
+.table th {
+    background-color: #0d6efd;
+    color: white;
+    border: none;
+}
+
+.table-striped tbody tr:nth-of-type(odd) {
+    background-color: rgba(13, 110, 253, 0.05);
+}
+
+/* أزرار الإجراءات */
+.btn-primary {
+    background-color: #0d6efd;
+    border-color: #0d6efd;
+}
+
+.btn-success {
+    background-color: #198754;
+    border-color: #198754;
+}
+
+.btn-danger {
+    background-color: #dc3545;
+    border-color: #dc3545;
+}
+
+.btn-warning {
+    background-color: #ffc107;
+    border-color: #ffc107;
+    color: #000;
+}
+
+/* تنسيق النموذج */
+.form-control {
+    border-radius: 5px;
+}
+
+.form-label {
+    font-weight: bold;
+    color: #495057;
+}
+
+/* تنسيق الأقدام */
+footer {
+    margin-top: 50px;
+    padding: 20px 0;
+    background-color: #e9ecef;
+    text-align: center;
+}
+
+/* تنسيق زر تسجيل الخروج */
+.logout-btn {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+}
+
+/* تنسيق الجدول ليدعم الاتجاه من اليمين لليسار */
+.table-responsive {
+    direction: rtl;
+}
+
+/* تنسيق علامات التبويب */
+.nav-tabs .nav-link {
+    border: 1px solid transparent;
+    border-top-left-radius: 0.375rem;
+    border-top-right-radius: 0.375rem;
+}
+
+.nav-tabs .nav-link.active {
+    border-color: #dee2e6 #dee2e6 #fff;
+}
+
+/* تنسيق مخصص للعناصر */
+.text-center {
+    text-align: center !important;
+}
+
+.mt-5 {
+    margin-top: 3rem !important;
+}
+
+.mb-4 {
+    margin-bottom: 1.5rem !important;
+}
+
+/* تنسيق مخصص للأزرار */
+.btn {
+    border-radius: 5px;
+}
+
+/* تنسيق مخصص للأيقونات */
+.fa {
+    margin-left: 5px;
+}
