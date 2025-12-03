@@ -1,0 +1,110 @@
+{% extends "base.html" %}
+
+{% block title %}لوحة التحكم - نظام الحجز الطبي{% endblock %}
+
+{% block content %}
+<div class="row">
+    <div class="col-12">
+        <h1 class="text-center mb-4">🏥 لوحة التحكم الطبية</h1>
+        
+        <!-- Navigation Tabs -->
+        <ul class="nav nav-tabs mb-4" id="myTab" role="tablist">
+            <li class="nav-item" role="presentation">
+                <button class="nav-link active" id="doctors-tab" data-bs-toggle="tab" data-bs-target="#doctors" type="button" role="tab">إدارة الأطباء</button>
+            </li>
+            <li class="nav-item" role="presentation">
+                <button class="nav-link" id="patients-tab" data-bs-toggle="tab" data-bs-target="#patients" type="button" role="tab">عرض الحجوزات</button>
+            </li>
+        </ul>
+        
+        <div class="tab-content" id="myTabContent">
+            <!-- Doctors Management Tab -->
+            <div class="tab-pane fade show active" id="doctors" role="tabpanel">
+                <div class="card">
+                    <div class="card-header bg-primary text-white">
+                        <h5 class="mb-0">إدارة الأطباء</h5>
+                    </div>
+                    <div class="card-body">
+                        <!-- Add Doctor Form -->
+                        <form id="add-doctor-form" class="mb-4">
+                            <div class="row">
+                                <div class="col-md-3">
+                                    <label for="doctor-name" class="form-label">اسم الدكتور</label>
+                                    <input type="text" class="form-control" id="doctor-name" required>
+                                </div>
+                                <div class="col-md-3">
+                                    <label for="doctor-specialty" class="form-label">التخصص</label>
+                                    <input type="text" class="form-control" id="doctor-specialty" required>
+                                </div>
+                                <div class="col-md-3">
+                                    <label for="doctor-workdays" class="form-label">أيام العمل</label>
+                                    <input type="text" class="form-control" id="doctor-workdays" required>
+                                </div>
+                                <div class="col-md-3">
+                                    <label for="doctor-schedule" class="form-label">المواعيد</label>
+                                    <input type="text" class="form-control" id="doctor-schedule" required>
+                                </div>
+                            </div>
+                            <button type="submit" class="btn btn-success mt-3">إضافة طبيب</button>
+                        </form>
+                        
+                        <!-- Doctors Table -->
+                        <div class="table-responsive">
+                            <table class="table table-striped" id="doctors-table">
+                                <thead class="table-dark">
+                                    <tr>
+                                        <th scope="col">الرقم</th>
+                                        <th scope="col">الاسم</th>
+                                        <th scope="col">التخصص</th>
+                                        <th scope="col">أيام العمل</th>
+                                        <th scope="col">المواعيد</th>
+                                        <th scope="col">الإجراءات</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="doctors-tbody">
+                                    <!-- Doctors will be loaded here via JavaScript -->
+                                </tbody>
+                            </table>
+                        </div>
+                        
+                        <button id="save-changes-btn" class="btn btn-primary mt-3">حفظ التغييرات</button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Patients Bookings Tab -->
+            <div class="tab-pane fade" id="patients" role="tabpanel">
+                <div class="card">
+                    <div class="card-header bg-info text-white">
+                        <h5 class="mb-0">قائمة الحجوزات</h5>
+                    </div>
+                    <div class="card-body">
+                        <div class="table-responsive">
+                            <table class="table table-striped" id="patients-table">
+                                <thead class="table-dark">
+                                    <tr>
+                                        <th scope="col">رقم الحجز</th>
+                                        <th scope="col">اسم المريض</th>
+                                        <th scope="col">رقم الهاتف</th>
+                                        <th scope="col">اسم الطبيب</th>
+                                        <th scope="col">التخصص</th>
+                                        <th scope="col">نوع الكشف</th>
+                                        <th scope="col">نوع الحجز</th>
+                                        <th scope="col">السعر</th>
+                                        <th scope="col">تاريخ الحجز</th>
+                                    </tr>
+                                </thead>
+                                <tbody id="patients-tbody">
+                                    <!-- Patients will be loaded here via JavaScript -->
+                                </tbody>
+                            </table>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<a href="{{ url_for('logout') }}" class="btn btn-danger position-absolute top-0 end-0 m-3">تسجيل خروج</a>
+{% endblock %}
